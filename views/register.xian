@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexStay | Create Account</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<aside class="auth-hero">
+
+    <div class="auth-brand">
+       <img src="/apexstay-logo.png"
+     alt="ApexStay Logo"
+     class="apex-logo">
+        ApexStay
+    </div>
+
+    <div>
+        <div class="hero-copy">
+            <div class="hero-eyebrow">
+                People first. Hospitality always.
+            </div>
+
+            <h2>Great stays begin with great teams.</h2>
+
+        </div>
+
+        <div class="hero-photo">
+            <div class="hero-photo-caption">
+                <strong>Every role. One exceptional team.</strong>
+                <span>Built for the rhythm of hospitality.</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-foot">
+        <span>ApexStay · Human Resources</span>
+    </div>
+
+</aside>
+
+<main class="auth-main">
+
+    <form class="auth-card register-card"
+          method="POST"
+          action="/register">
+
+        <div class="auth-kicker">
+            JOIN YOUR APEXSTAY WORKSPACE
+        </div>
+
+        <h1>Your team starts here.</h1>
+
+        {{#if error_msg}}
+            <div class="error">{{error_msg}}</div>
+        {{/if}}
+
+        {{#if isFirstAccount}}
+            <div class="notice">
+                <strong>First account setup:</strong>
+                The first registered account becomes the HR Administrator.
+            </div>
+        {{else}}
+            <div class="notice">
+                New registrations are assigned Staff access.
+                An administrator can update your role.
+            </div>
+        {{/if}}
+
+        <div class="register-grid">
+
+            <div class="field">
+                <label>First name *</label>
+                <input
+                    type="text"
+                    name="first_name"
+                    required
+                    placeholder="Enter first name"
+                    autocomplete="given-name">
+            </div>
+
+            <div class="field">
+                <label>Last name *</label>
+                <input
+                    type="text"
+                    name="last_name"
+                    required
+                    placeholder="Enter last name"
+                    autocomplete="family-name">
+            </div>
+
+            <div class="field full">
+                <label>Work email *</label>
+                <input
+                    type="email"
+                    name="email"
+                    required
+                    placeholder="you@grandapex.com"
+                    autocomplete="email">
+            </div>
+
+            <div class="field">
+                <label>Hotel workspace *</label>
+                <select name="hotel_workspace" required>
+                    <option value="">Select hotel workspace</option>
+                    <option>The Grand Apex</option>
+                    <option>Guest Reservation & Front Desk</option>
+                    <option>Timekeeping and Payroll</option>
+                    <option>Human Resources and Staff Management</option>
+                    <option>Inventory</option>
+                    <option>HouseKeeping</option>
+                    <option>Restaurant Kiosk</option>
+                    <option>Amenities Booking</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Employee ID</label>
+                <input
+                    type="text"
+                    name="employee_code"
+                    placeholder="e.g. EMP-0001">
+            </div>
+
+            <div class="field full">
+                <label>Job position</label>
+                <input
+                    type="text"
+                    name="job_title"
+                    placeholder="e.g. Front Desk Associate">
+                <small>
+                    Your HR team verifies your position.
+                    This does not grant system access.
+                </small>
+            </div>
+
+            <div class="field">
+                <label>Password *</label>
+                <input
+                    type="password"
+                    name="password"
+                    required
+                    minlength="8"
+                    placeholder="Create password"
+                    autocomplete="new-password">
+            </div>
+
+            <div class="field">
+                <label>Confirm password *</label>
+                <input
+                    type="password"
+                    name="confirmPassword"
+                    required
+                    minlength="8"
+                    placeholder="Repeat password"
+                    autocomplete="new-password">
+            </div>
+
+        </div>
+
+        <div class="auth-row">
+            <span>◈ Account access: Employee</span>
+            <span>Approval required</span>
+        </div>
+
+        <button class="btn" type="submit">
+            Create account →
+        </button>
+
+        <div class="auth-bottom">
+            Already have an account?
+            <a href="/login">Log in</a>
+        </div>
+
+    </form>
+
+    <div class="auth-legal">
+        <span>© 2026 ApexStay ERP</span>
+        <span>Privacy policy</span>
+        <span>Terms of use</span>
+    </div>
+
+</main>
+
+</body>
+</html>

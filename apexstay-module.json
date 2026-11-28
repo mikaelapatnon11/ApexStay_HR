@@ -1,0 +1,10 @@
+{
+  "project": "HR Management \u2014 Central Identity Provider",
+  "service": "hr",
+  "port": 3002,
+  "database": "apexstay_hr",
+  "host": "existing-apexstay-aws-ec2",
+  "auth_service": "HR module on internal port 3002",
+  "auth_integration_status": "planned; HR currently uses express-session, shared JWT API must still be implemented and tested",
+  "module_integration_status": "development handoff; not production-certified"
+}
