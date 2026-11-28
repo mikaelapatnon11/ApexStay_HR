@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ApexStay — Improved HR and Staff Management System
 
 Built on the supplied XianFire / Node.js / Express / MySQL project structure.
@@ -54,3 +55,6 @@ Set a strong `SESSION_SECRET` and MySQL password before deployment. Configure we
 - `GET /api/activities?page=1`, `GET /api/notifications?page=1`
 
 Management APIs require an authenticated Admin or HR Manager account. The database migration includes HR employees, positions, schedules, leave, attendance, payroll, holidays, notifications, activity logs and payroll handoff tables.
+=======
+# ApexStay_HR
+>>>>>>> 0030136b5d525c58b438a57f4db053d54b838e77
